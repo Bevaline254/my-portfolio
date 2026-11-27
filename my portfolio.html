@@ -1,0 +1,184 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f1f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #5b3c88;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #392454;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d8b4fe;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #5b3c88;
+            border-bottom: 2px solid #5b3c88;
+            padding-bottom: 8px;
+        }
+
+        ul {
+            line-height: 2;
+        }
+
+        button {
+            background-color: #5b3c88;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #392454;
+        }
+
+        footer {
+            background-color: #392454;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media screen and (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            section {
+                margin: 10px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>MY PERSONAL PORTFOLIO</h1>
+        <p>Welcome to my personal website</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#personal">Personal Information</a>
+        <a href="#career">Career Objective</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+    </nav>
+
+    <!-- Personal Information -->
+    <section id="personal">
+        <h2>Personal Information</h2>
+
+        <p><strong>bevaline chepngetich:</strong> Your Full Name</p>
+        <p><strong>Nationality:</strong> Kenyan</p>
+        <p><strong>Hobbies:</strong> Dancing, travelling and learning new things</p>
+    </section>
+
+    <!-- Career Objective -->
+    <section id="career">
+        <h2>Career Objective</h2>
+
+        <p>
+            My career objective is to become a skilled and successful
+            IT professional. I aim to gain knowledge, develop my
+            technical skills and acquire practical experience in
+            Information Technology. I am hardworking, creative,
+            self-motivated and committed to achieving my goals.
+        </p>
+    </section>
+
+    <!-- Educational Background -->
+    <section id="education">
+        <h2>Educational Background</h2>
+
+        <p><strong>Current Institution:</strong> Kabarak University</p>
+
+        <p><strong>Course:</strong> Diploma in Information Technology</p>
+
+        <p><strong>Level/Year:</strong> Year 1.2</p>
+    </section>
+
+    <!-- Skills and Abilities -->
+    <section id="skills">
+        <h2>Skills and Abilities</h2>
+
+        <ul>
+            <li>Computer literacy</li>
+            <li>Communication skills</li>
+            <li>Teamwork and collaboration</li>
+            <li>Leadership skills</li>
+            <li>Time management</li>
+            <li>Problem-solving skills</li>
+            <li>Creativity and innovation</li>
+            <li>Basic HTML and CSS</li>
+        </ul>
+    </section>
+
+    <!-- JavaScript Section -->
+    <section id="welcome">
+        <h2>Welcome Message</h2>
+
+        <p id="message">
+            Thank you for visiting my portfolio.
+        </p>
+
+        <button onclick="showMessage()">Click Me</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Portfolio</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+            "Welcome to my portfolio! I am passionate about learning, growing and achieving my dreams.";
+        }
+    </script>
+
+</body>
+</html>
